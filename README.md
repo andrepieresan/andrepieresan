@@ -1,4 +1,4 @@
-# Hi, I'm Andre 👋
+# I'm André 
 
 **Software Engineer | Agentic Engineer**
 
