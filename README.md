@@ -21,7 +21,7 @@ My background combines engineering, product, and business perspectives, with a f
 
 ### Languages & Runtimes
 
-<p align="center">
+<p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=ts,js,go,nodejs,bun,py,php&perline=7" />
   </a>
@@ -29,7 +29,7 @@ My background combines engineering, product, and business perspectives, with a f
 
 ### Backend & Frontend
 
-<p align="center">
+<p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=nestjs,adonis,express,react,vue,vite,prisma&perline=7" />
   </a>
@@ -37,7 +37,7 @@ My background combines engineering, product, and business perspectives, with a f
 
 ### Data & Infrastructure
 
-<p align="center">
+<p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&perline=5" />
   </a>
@@ -45,7 +45,7 @@ My background combines engineering, product, and business perspectives, with a f
 
 ### DevOps & Delivery
 
-<p align="center">
+<p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,githubactions,gitlab,vercel,pnpm&perline=8" />
   </a>
