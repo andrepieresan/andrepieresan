@@ -1,4 +1,4 @@
-# I'm André 
+# I'm Andre 👋
 
 **Software Engineer | Agentic Engineer**
 
@@ -21,30 +21,37 @@ My background combines engineering, product, and business perspectives, with a f
 
 ### Languages & Runtimes
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=flat&logo=bun&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,go,nodejs,bun,py,php&perline=7" />
+  </a>
+</p>
 
 ### Backend & Frontend
 
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nestjs,adonis,express,react,vue,vite,prisma&perline=7" />
+  </a>
+</p>
 
 ### Data & Infrastructure
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase&perline=5" />
+  </a>
+</p>
+
+### DevOps & Delivery
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,githubactions,gitlab,vercel,pnpm&perline=8" />
+  </a>
+</p>
+
+Additional experience with **Fastify, Helm, SOPS, K9s, Puppeteer, n8n, Evolution API, Salesforce Lightning, Vitest, REST, OpenAPI and Webhooks**.
 
 ## Selected Work
 
@@ -86,5 +93,7 @@ I use AI agents throughout the engineering lifecycle to:
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-André_Pieresan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/andrepieresan/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-andrepieresan-181717?style=flat&logo=github&logoColor=white)](https://github.com/andrepieresan)
+
 [![Email](https://img.shields.io/badge/Email-andrepieresan%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:andrepieresan@gmail.com)
