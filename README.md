@@ -4,7 +4,7 @@
 
 I build and operate **B2B SaaS platforms, AI-assisted engineering workflows, automations, crawlers, and high-volume integrations**.
 
-With **7 years of experience in software engineering and 9 years in technology**, I work across the full development lifecycle—from architecture and product decisions to deployment, observability, and production operations.
+With **5 years of experience in software engineering and 9 years in technology**, I work across the full development lifecycle—from architecture and product decisions to deployment, observability, and production operations.
 
 My background combines engineering, product, and business perspectives, with a focus on modernizing legacy systems, improving operational resilience, and delivering scalable solutions for complex environments.
 
